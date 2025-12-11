@@ -1,0 +1,12 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.inFolder("01 - Yo/01 - Reflexiones")
+        - file.ext != ".base"
+    order:
+      - file.name
+      - file.ctime
+    columnSize:
+      file.name: 228
